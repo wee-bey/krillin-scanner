@@ -839,3 +839,23 @@ Rejected: 17 coin daily bias against · 15 against the BTC regime (risk-off) · 
 
 Gated subset so far: 2689 closed, 0.024R avg, PF 1.06 (first half 0.011R / second half 0.04R). Everything: -0.071R, PF 0.85.
 Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
+--- 2026-11-30T02:02:28.281Z
+Fable · BTC 59,341 vs daily MA100 77,189 (-23.123%) → RISK-OFF (23 d since the flip; daily EMA200/SMMA99 below)
+Book A target -0.792x BTC (-7,920 on 10,000) · Book C 0x
+Context 2026-11-28: BTC daily bearish / 4h neutral / weekly neutral · daily regime trend_down · 30-day -25.9% · BTC at HTF resistance: yes
+
+Watch list 2026-11-28 (4h/1d, gated): 5 of 20 signals passed
+• BLUR · B7 4h short · grade A · asks 0.007245–0.008394 · stop 0.009347 (16.7%) · TP1 0.006125 (1.41R, HTF swing low) · TP2 0.003762 (3.18R) · ⚠ weekend signal
+  Bearish 4h compression short: 4h compression resolved down
+• HAEDAL · B7 4h short · grade B · asks 0.020097–0.020897 · stop 0.021757 (5.5%) · TP1 0.018853 (1.58R, HTF S/R flip) · TP2 0.016893 (3.32R) · TP3 0.015371 (4.67R) · ⚠ weekend signal
+  Bearish 4h compression short: 4h compression resolved down
+• ACE · D5 1d short · grade B · asks 0.088915–0.096071 · stop 0.106992 (14.2%) · TP1 0.081138 (0.943R, HTF S/R flip) · TP2 0.072868 (1.56R) · ⚠ weekend signal
+  Daily trend-line breakdown retest (short): Daily ascending trend line (3 touches over 117 bars) broken 7 bar(s) ago
+• INIT · D5 4h short · grade B · asks 0.084998–0.090369 · stop 0.098426 (11.1%) · TP1 0.079147 (0.958R, HTF S/R flip) · TP2 0.066826 (2.21R) · TP3 0.060516 (2.85R) · ⚠ weekend signal
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 12 bars) broken 0 bar(s) ago
+• INIT · D5 4h short · grade B · asks 0.086332–0.091455 · stop 0.099140 (10.5%) · TP1 0.079023 (1.14R, HTF S/R flip) · TP2 0.073662 (1.71R) · TP3 0.066702 (2.45R) · ⚠ weekend signal
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 12 bars) broken 3 bar(s) ago
+Rejected: 15 coin daily bias against · 13 against the BTC regime (risk-off) · 13 2+ warnings · 2 pre-pump: daily MA100 descending above price · 1 highs shrinking: momentum waning
+
+Gated subset so far: 2691 closed, 0.024R avg, PF 1.06 (first half 0.011R / second half 0.04R). Everything: -0.071R, PF 0.85.
+Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
