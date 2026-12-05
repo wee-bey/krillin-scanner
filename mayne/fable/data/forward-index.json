@@ -1,7 +1,7 @@
 {
  "version": 1,
  "engine": "mayne.fable-js.1",
- "updated": "2026-12-04T17:27:57.788Z",
+ "updated": "2026-12-05T17:32:05.519Z",
  "shipped": {
   "P1": "B0",
   "P2": "B0",
@@ -24,7 +24,7 @@
  },
  "coverage": {
   "from": "2026-10-17",
-  "through": "2026-12-03",
+  "through": "2026-12-04",
   "coins": 86
  },
  "rules": {
@@ -38,7 +38,7 @@
  "summary": {
   "P1": {
    "all": {
-    "armed": 61,
+    "armed": 62,
     "filled": 54,
     "closed": 53,
     "open": 1,
@@ -53,7 +53,7 @@
    },
    "regime": {
     "bear": {
-     "armed": 31,
+     "armed": 32,
      "filled": 26,
      "closed": 25,
      "open": 1,
@@ -125,7 +125,7 @@
      "maxDD": 8.5532
     },
     "2026-12": {
-     "armed": 13,
+     "armed": 14,
      "filled": 11,
      "closed": 10,
      "open": 1,
@@ -155,7 +155,7 @@
      "maxDD": 7.2286
     },
     "A": {
-     "armed": 20,
+     "armed": 21,
      "filled": 17,
      "closed": 17,
      "open": 0,
@@ -199,7 +199,7 @@
      "maxDD": 4.3995
     },
     "short": {
-     "armed": 46,
+     "armed": 47,
      "filled": 42,
      "closed": 41,
      "open": 1,
@@ -215,7 +215,7 @@
    },
    "path": {
     "continuation": {
-     "armed": 22,
+     "armed": 23,
      "filled": 22,
      "closed": 22,
      "open": 0,
@@ -245,7 +245,7 @@
    },
    "krillin": {
     "no opposite Krillin signal (M3)": {
-     "armed": 40,
+     "armed": 41,
      "filled": 35,
      "closed": 34,
      "open": 1,
@@ -275,7 +275,7 @@
    },
    "tracked": {
     "B1": {
-     "armed": 59,
+     "armed": 60,
      "filled": 52,
      "closed": 50,
      "open": 2,
@@ -289,7 +289,7 @@
      "maxDD": 8.5532
     },
     "F_P1": {
-     "armed": 20,
+     "armed": 21,
      "filled": 20,
      "closed": 20,
      "open": 0,
@@ -306,32 +306,32 @@
   },
   "P2": {
    "all": {
-    "armed": 314,
-    "filled": 264,
-    "closed": 261,
-    "open": 3,
-    "expired": 48,
-    "cancelled": 0,
-    "win": 0.2414,
-    "avgR": -0.2363,
-    "sumR": -61.6618,
-    "avgRgross": -0.1314,
-    "pf": 0.7211,
+    "armed": 323,
+    "filled": 269,
+    "closed": 269,
+    "open": 0,
+    "expired": 52,
+    "cancelled": 1,
+    "win": 0.2416,
+    "avgR": -0.2266,
+    "sumR": -60.9524,
+    "avgRgross": -0.1204,
+    "pf": 0.7324,
     "maxDD": 72.8992
    },
    "regime": {
     "bear": {
-     "armed": 153,
-     "filled": 124,
-     "closed": 121,
-     "open": 3,
-     "expired": 27,
-     "cancelled": 0,
-     "win": 0.2149,
-     "avgR": -0.2863,
-     "sumR": -34.6403,
-     "avgRgross": -0.1812,
-     "pf": 0.6723,
+     "armed": 162,
+     "filled": 129,
+     "closed": 129,
+     "open": 0,
+     "expired": 31,
+     "cancelled": 1,
+     "win": 0.2171,
+     "avgR": -0.263,
+     "sumR": -33.9309,
+     "avgRgross": -0.1552,
+     "pf": 0.6981,
      "maxDD": 44.7684
     },
     "bull": {
@@ -393,47 +393,47 @@
      "maxDD": 35.3227
     },
     "2026-12": {
-     "armed": 45,
-     "filled": 36,
-     "closed": 33,
-     "open": 3,
-     "expired": 7,
-     "cancelled": 0,
-     "win": 0.1818,
-     "avgR": -0.2987,
-     "sumR": -9.8559,
-     "avgRgross": -0.211,
-     "pf": 0.6664,
+     "armed": 54,
+     "filled": 41,
+     "closed": 41,
+     "open": 0,
+     "expired": 11,
+     "cancelled": 1,
+     "win": 0.1951,
+     "avgR": -0.2231,
+     "sumR": -9.1465,
+     "avgRgross": -0.1235,
+     "pf": 0.7475,
      "maxDD": 15.2344
     }
    },
    "grade": {
     "A+": {
-     "armed": 129,
-     "filled": 108,
-     "closed": 107,
-     "open": 1,
-     "expired": 21,
+     "armed": 131,
+     "filled": 109,
+     "closed": 109,
+     "open": 0,
+     "expired": 22,
      "cancelled": 0,
-     "win": 0.243,
-     "avgR": -0.231,
-     "sumR": -24.715,
-     "avgRgross": -0.1227,
-     "pf": 0.7279,
+     "win": 0.2385,
+     "avgR": -0.2456,
+     "sumR": -26.7708,
+     "avgRgross": -0.1388,
+     "pf": 0.7118,
      "maxDD": 39.2535
     },
     "A": {
-     "armed": 155,
-     "filled": 130,
-     "closed": 128,
-     "open": 2,
-     "expired": 24,
+     "armed": 162,
+     "filled": 134,
+     "closed": 134,
+     "open": 0,
+     "expired": 27,
      "cancelled": 0,
-     "win": 0.2578,
-     "avgR": -0.1677,
-     "sumR": -21.4655,
-     "avgRgross": -0.0704,
-     "pf": 0.7961,
+     "win": 0.2612,
+     "avgR": -0.1396,
+     "sumR": -18.7003,
+     "avgRgross": -0.0381,
+     "pf": 0.8298,
      "maxDD": 30.5867
     },
     "B": {
@@ -442,7 +442,7 @@
      "closed": 26,
      "open": 0,
      "expired": 3,
-     "cancelled": 0,
+     "cancelled": 1,
      "win": 0.1538,
      "avgR": -0.5954,
      "sumR": -15.4813,
@@ -453,77 +453,77 @@
    },
    "dir": {
     "long": {
-     "armed": 121,
-     "filled": 100,
-     "closed": 99,
-     "open": 1,
+     "armed": 123,
+     "filled": 102,
+     "closed": 102,
+     "open": 0,
      "expired": 21,
      "cancelled": 0,
-     "win": 0.1818,
-     "avgR": -0.5123,
-     "sumR": -50.7149,
-     "avgRgross": -0.3795,
-     "pf": 0.4523,
-     "maxDD": 57.7609
+     "win": 0.1863,
+     "avgR": -0.4874,
+     "sumR": -49.7108,
+     "avgRgross": -0.3522,
+     "pf": 0.476,
+     "maxDD": 58.7864
     },
     "short": {
-     "armed": 193,
-     "filled": 164,
-     "closed": 162,
-     "open": 2,
-     "expired": 27,
-     "cancelled": 0,
-     "win": 0.2778,
-     "avgR": -0.0676,
-     "sumR": -10.9469,
-     "avgRgross": 0.0203,
-     "pf": 0.9148,
+     "armed": 200,
+     "filled": 167,
+     "closed": 167,
+     "open": 0,
+     "expired": 31,
+     "cancelled": 1,
+     "win": 0.2754,
+     "avgR": -0.0673,
+     "sumR": -11.2416,
+     "avgRgross": 0.0212,
+     "pf": 0.9154,
      "maxDD": 37.0596
     }
    },
    "path": {
     "continuation": {
-     "armed": 98,
-     "filled": 79,
-     "closed": 79,
+     "armed": 100,
+     "filled": 81,
+     "closed": 81,
      "open": 0,
-     "expired": 18,
+     "expired": 19,
      "cancelled": 0,
-     "win": 0.2405,
-     "avgR": -0.2105,
-     "sumR": -16.6282,
-     "avgRgross": -0.0975,
-     "pf": 0.7552,
+     "win": 0.2469,
+     "avgR": -0.1802,
+     "sumR": -14.5986,
+     "avgRgross": -0.0624,
+     "pf": 0.7889,
      "maxDD": 21.3524
     },
     "reversal": {
-     "armed": 216,
-     "filled": 185,
-     "closed": 182,
-     "open": 3,
-     "expired": 30,
-     "cancelled": 0,
-     "win": 0.2418,
-     "avgR": -0.2474,
-     "sumR": -45.0336,
-     "avgRgross": -0.146,
-     "pf": 0.706,
+     "armed": 223,
+     "filled": 188,
+     "closed": 188,
+     "open": 0,
+     "expired": 33,
+     "cancelled": 1,
+     "win": 0.2394,
+     "avgR": -0.2466,
+     "sumR": -46.3538,
+     "avgRgross": -0.1454,
+     "pf": 0.7077,
      "maxDD": 57.2417
     }
    },
    "krillin": {
     "no opposite Krillin signal (M3)": {
-     "armed": 267,
-     "filled": 225,
-     "closed": 222,
-     "open": 3,
-     "expired": 40,
-     "cancelled": 0,
-     "win": 0.2342,
-     "avgR": -0.2572,
-     "sumR": -57.1015,
-     "avgRgross": -0.1488,
-     "pf": 0.7,
+     "armed": 276,
+     "filled": 230,
+     "closed": 230,
+     "open": 0,
+     "expired": 44,
+     "cancelled": 1,
+     "win": 0.2348,
+     "avgR": -0.2452,
+     "sumR": -56.3921,
+     "avgRgross": -0.1354,
+     "pf": 0.7138,
      "maxDD": 67.1501
     },
     "opposite Krillin signal": {
@@ -543,18 +543,18 @@
    },
    "tracked": {
     "B1": {
-     "armed": 286,
-     "filled": 241,
-     "closed": 236,
-     "open": 5,
-     "expired": 43,
-     "cancelled": 0,
-     "win": 0.1398,
-     "avgR": -0.459,
-     "sumR": -108.3242,
-     "avgRgross": -0.363,
-     "pf": 0.5182,
-     "maxDD": 109.9423
+     "armed": 294,
+     "filled": 245,
+     "closed": 243,
+     "open": 2,
+     "expired": 47,
+     "cancelled": 1,
+     "win": 0.1399,
+     "avgR": -0.415,
+     "sumR": -100.8379,
+     "avgRgross": -0.3173,
+     "pf": 0.5652,
+     "maxDD": 114.3442
     },
     "F_P2": {
      "armed": 40,
@@ -772,11 +772,11 @@
   },
   "P2D": {
    "all": {
-    "armed": 65,
+    "armed": 66,
     "filled": 56,
     "closed": 56,
     "open": 0,
-    "expired": 8,
+    "expired": 9,
     "cancelled": 1,
     "win": 0.3036,
     "avgR": -0.1536,
@@ -787,11 +787,11 @@
    },
    "regime": {
     "bear": {
-     "armed": 33,
+     "armed": 34,
      "filled": 26,
      "closed": 26,
      "open": 0,
-     "expired": 6,
+     "expired": 7,
      "cancelled": 1,
      "win": 0.3077,
      "avgR": -0.1525,
@@ -859,11 +859,11 @@
      "maxDD": 13.0467
     },
     "2026-12": {
-     "armed": 6,
+     "armed": 7,
      "filled": 4,
      "closed": 4,
      "open": 0,
-     "expired": 1,
+     "expired": 2,
      "cancelled": 1,
      "win": 0.5,
      "avgR": 0.5033,
@@ -889,11 +889,11 @@
      "maxDD": 10.2178
     },
     "A": {
-     "armed": 31,
+     "armed": 32,
      "filled": 27,
      "closed": 27,
      "open": 0,
-     "expired": 3,
+     "expired": 4,
      "cancelled": 1,
      "win": 0.4074,
      "avgR": 0.0818,
@@ -919,11 +919,11 @@
    },
    "dir": {
     "long": {
-     "armed": 18,
+     "armed": 19,
      "filled": 14,
      "closed": 14,
      "open": 0,
-     "expired": 4,
+     "expired": 5,
      "cancelled": 0,
      "win": 0.2857,
      "avgR": -0.2973,
@@ -949,11 +949,11 @@
    },
    "path": {
     "continuation": {
-     "armed": 21,
+     "armed": 22,
      "filled": 19,
      "closed": 19,
      "open": 0,
-     "expired": 2,
+     "expired": 3,
      "cancelled": 0,
      "win": 0.3684,
      "avgR": -0.1133,
@@ -993,11 +993,11 @@
      "maxDD": 15.8721
     },
     "opposite Krillin signal": {
-     "armed": 23,
+     "armed": 24,
      "filled": 22,
      "closed": 22,
      "open": 0,
-     "expired": 1,
+     "expired": 2,
      "cancelled": 0,
      "win": 0.4091,
      "avgR": 0.2319,
