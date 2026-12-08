@@ -1055,3 +1055,19 @@ Rejected: 8 coin daily bias against · 7 against the BTC regime (risk-off) · 4 
 
 Gated subset so far: 2783 closed, 0.029R avg, PF 1.07 (first half 0.011R / second half 0.048R). Everything: -0.069R, PF 0.85.
 Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
+--- 2026-12-08T20:37:12.478Z
+Fable · BTC 47,395 vs daily MA100 74,916 (-36.737%) → RISK-OFF (32 d since the flip; daily EMA200/SMMA99 below)
+Book A target -0.484x BTC (-4,840 on 10,000) · Book C 0x
+Context 2026-12-07: BTC daily bearish / 4h bearish / weekly neutral · daily regime trend_down · 30-day -38.8% · BTC at HTF resistance: no
+
+Watch list 2026-12-07 (4h/1d, gated): 3 of 28 signals passed
+• NVDA · D5 4h short · grade B · asks 130.381000–132.315000 · stop 135.217000 (2.7%) · TP1 106.695000 (7.04R, 12h channel bottom (resistance line cloned) (moves each candle)) · TP2 102.865000 (8.12R) · TP3 97.719400 (9.57R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 88 bars) broken 0 bar(s) ago
+• SOXS · B7 4h short · grade B · asks 52.787800–53.043400 · stop 55.670800 (5.1%) · TP1 50.579000 (0.877R, HTF S/R flip) · TP2 48.819300 (1.53R) · TP3 46.309000 (2.45R)
+  Bearish 4h compression short: 4h compression resolved down
+• KORU · D5 4h short · grade B · asks 7.087210–7.305470 · stop 7.632870 (5.5%) · TP1 6.759130 (1.18R, HTF S/R flip) · TP2 6.475130 (1.89R) · TP3 6.031130 (3R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 56 bars) broken 0 bar(s) ago by a strong candle
+Rejected: 23 coin daily bias against · 22 against the BTC regime (risk-off) · 15 pre-pump: daily MA100 descending above price · 10 2+ warnings · 6 highs shrinking: momentum waning
+
+Gated subset so far: 2787 closed, 0.029R avg, PF 1.07 (first half 0.011R / second half 0.049R). Everything: -0.07R, PF 0.85.
+Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
