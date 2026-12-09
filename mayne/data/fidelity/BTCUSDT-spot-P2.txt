@@ -1,5 +1,5 @@
-mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-07 23:45 UTC · full daily history for W/D
-This chart: 227 armed · 192 filled · 47W/145L · -37.7R · 252 expired · 347 invalidated
+mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-08 23:45 UTC · full daily history for W/D
+This chart: 227 armed · 193 filled · 47W/146L · -38.7R · 252 expired · 347 invalidated
 [2017-10-18 13:45 UTC] TAG LONG H4 FVG 5010.2-5173.1 rev
 [2017-10-18 16:00 UTC] TURN LONG SFP H1
 [2017-10-18 18:30 UTC] REJ LONG D3 R:R 0.7 | rev | en 5400.01 sl 5026.4694 pt 5649.99
@@ -3208,3 +3208,4 @@ This chart: 227 armed · 192 filled · 47W/145L · -37.7R · 252 expired · 347 
 [2026-12-07 10:30 UTC] ARM SHORT A +SWEEP +OB/FVG | cont H1 OB+FVG | turn continuation (H1 POI from a displaced HTF break) | att 1 | en 48281.48 sl 48846.292 (trigger swing (continuation), 1.78 ATR) pl 46757.99 pt 45552.11 rr 4.83 ft 40832.87 | tagged 2026-12-07 03:00
 [2026-12-07 22:45 UTC] EXP SHORT no fill in 48 bars
 [2026-12-07 23:45 UTC] ARM SHORT A +SWEEP +OB/FVG | cont H1 OB+FVG | turn continuation (H1 POI from a displaced HTF break) | att 2 | en 47742.35 sl 48162.21 (trigger swing (continuation), 1.29 ATR) pl 46902.63 pt 46066.66 rr 3.99 ft 40832.87 | tagged 2026-12-07 03:00
+[2026-12-08 12:15 UTC] CLOSE SHORT stopped -1.00R
