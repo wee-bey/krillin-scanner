@@ -1152,3 +1152,29 @@ Rejected: 49 coin daily bias against · 45 against the BTC regime (risk-off) · 
 
 Gated subset so far: 2818 closed, 0.027R avg, PF 1.07 (first half 0.011R / second half 0.045R). Everything: -0.071R, PF 0.85.
 Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
+--- 2026-12-13T00:17:34.204Z
+Fable · BTC 46,941 vs daily MA100 73,714 (-36.32%) → RISK-OFF (36 d since the flip; daily EMA200/SMMA99 below)
+Book A target -0.455x BTC (-4,550 on 10,000) · Book C 0x
+Context 2026-12-11: BTC daily bearish / 4h neutral / weekly neutral · daily regime trend_down · 30-day -36.4% · BTC at HTF resistance: no
+
+Watch list 2026-12-11 (4h/1d, gated): 8 of 56 signals passed
+• FIL · D5 4h short · grade A · asks 0.391517–0.398660 · stop 0.409374 (3.3%) · TP1 0.296243 (7.64R, Daily descending trend line (4 touches, broken 13 bars ago: retest support) (moves each candle)) · TP2 0.263963 (10.1R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 26 bars) broken 0 bar(s) ago
+• INTC · D5 4h short · grade A · asks 54.147100–54.908000 · stop 56.049400 (2.6%) · TP1 52.094200 (1.84R, HTF S/R flip) · TP2 49.630500 (3.6R) · TP3 48.230500 (4.6R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 83 bars) broken 2 bar(s) ago
+• MVLL · D5 4h short · grade B · asks 8.049210–8.343430 · stop 8.784770 (6.5%) · TP1 7.631110 (1.14R, Daily bullish inefficiency (unfilled)) · TP2 6.990090 (2.33R) · TP3 6.630110 (2.99R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (3 touches over 82 bars) broken 0 bar(s) ago
+• ZHONGJI · D5 1d short · grade B · asks 63.466600–66.783400 · stop 71.758500 (9.3%) · TP1 49.430400 (2.67R, 12h channel bottom (resistance line cloned) (moves each candle))
+  Daily trend-line breakdown retest (short): Daily ascending trend line (2 touches over 12 bars) broken 0 bar(s) ago
+• SYN · D5 4h short · grade B · asks 0.063803–0.066877 · stop 0.071488 (8.6%) · TP1 0.057257 (1.53R, HTF S/R flip) · TP2 0.052217 (2.42R) · TP3 0.047057 (3.34R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 28 bars) broken 1 bar(s) ago by a strong candle
+• LA · D5 4h short · grade B · asks 0.030585–0.031352 · stop 0.032502 (4.5%) · TP1 0.028554 (1.81R, 4h bullish inefficiency (unfilled)) · TP2 0.027264 (2.73R) · TP3 0.022941 (5.8R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 15 bars) broken 0 bar(s) ago
+• MVLL · D5 1d short · grade C · asks 8.554810–9.337190 · stop 10.510700 (15.8%) · TP1 6.928700 (1.5R, 12h descending trend line (3 touches, broken 6 bars ago: retest support) (moves each candle)) · TP2 -4.619250 (9.55R)
+  Daily trend-line breakdown retest (short): Daily ascending trend line (2 touches over 12 bars) broken 0 bar(s) ago
+• PEPE · D5 4h short · grade C · asks 0.003700–0.003760 · stop 0.003850 (2.9%) · TP1 0.003602 (1.26R, Daily EMA21) · TP2 0.003524 (1.96R) · TP3 0.003362 (3.43R)
+  4h trend-line breakdown retest (short): 4h ascending trend line (2 touches over 31 bars) broken 2 bar(s) ago
+Rejected: 44 coin daily bias against · 33 against the BTC regime (risk-off) · 20 pre-pump: daily MA100 descending above price · 14 2+ warnings · 4 stop under 1%
+
+Gated subset so far: 2823 closed, 0.027R avg, PF 1.07 (first half 0.011R / second half 0.044R). Everything: -0.07R, PF 0.85.
+Planning aid only, not financial advice. https://wee-bey.github.io/krillin-scanner/fable/
