@@ -1,5 +1,5 @@
-mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-12 23:45 UTC · full daily history for W/D
-This chart: 228 armed · 194 filled · 48W/146L · -36.7R · 254 expired · 348 invalidated
+mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-14 23:45 UTC · full daily history for W/D
+This chart: 228 armed · 194 filled · 48W/146L · -36.7R · 255 expired · 348 invalidated
 [2017-10-18 13:45 UTC] TAG LONG H4 FVG 5010.2-5173.1 rev
 [2017-10-18 16:00 UTC] TURN LONG SFP H1
 [2017-10-18 18:30 UTC] REJ LONG D3 R:R 0.7 | rev | en 5400.01 sl 5026.4694 pt 5649.99
@@ -3221,3 +3221,7 @@ This chart: 228 armed · 194 filled · 48W/146L · -36.7R · 254 expired · 348 
 [2026-12-11 11:00 UTC] TURN SHORT SFP H1
 [2026-12-11 14:00 UTC] REJ SHORT D3 R:R 0.5 | rev | en 46588.02 sl 47312.461 pt 46211.53
 [2026-12-11 14:30 UTC] ZEXP SHORT target reached before a trigger
+[2026-12-13 05:00 UTC] TAG SHORT H4 FVG 48520.64-48733.93 rev
+[2026-12-13 12:00 UTC] TURN SHORT SFP H4
+[2026-12-13 16:45 UTC] REJ SHORT D3 R:R 0.2 | rev | en 47676.8 sl 48790.63 pt 47405.13
+[2026-12-14 01:45 UTC] ZEXP SHORT target reached before a trigger
