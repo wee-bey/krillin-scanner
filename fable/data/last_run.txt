@@ -1,3 +1,4 @@
-[05:22:24] regime: 2026-12-13 BTC 47,575 vs daily MA100 73,080 (-34.9%) → risk-off, 38 d since the flip · book A 152.0% since 2021-06-01, replay year 62.4%; book C replay year -4.4%
-[05:22:25] gates: 21369 4h/1d signals in the history, 2861 pass (2826 closed: 0.027R, PF 1.07; first half 0.011R, second half 0.043R) · 2026-12-12: 15 4h/1d signals, 5 on the watch list
-[05:22:25] done in 2 s · 3 downloads
+[03:48:39] regime: 2026-12-14 BTC 45,717 vs daily MA100 72,741 (-37.152%) → risk-off, 39 d since the flip · book A 156.5% since 2021-06-01, replay year 65.3%; book C replay year -4.4%
+[03:48:39] gates: 21434 4h/1d signals in the history, 2878 pass (2839 closed: 0.025R, PF 1.06; first half 0.011R, second half 0.039R) · 2026-12-14: 40 4h/1d signals, 10 on the watch list
+[03:48:39] digest alert: telegram not configured (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID)
+[03:48:39] done in 2 s · 3 downloads
