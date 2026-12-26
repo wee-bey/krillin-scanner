@@ -1,5 +1,5 @@
-mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-24 23:45 UTC · full daily history for W/D
-This chart: 228 armed · 194 filled · 48W/146L · -36.7R · 255 expired · 348 invalidated
+mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-25 23:45 UTC · full daily history for W/D
+This chart: 229 armed · 195 filled · 48W/147L · -37.7R · 255 expired · 348 invalidated
 [2017-10-18 13:45 UTC] TAG LONG H4 FVG 5010.2-5173.1 rev
 [2017-10-18 16:00 UTC] TURN LONG SFP H1
 [2017-10-18 18:30 UTC] REJ LONG D3 R:R 0.7 | rev | en 5400.01 sl 5026.4694 pt 5649.99
@@ -3226,3 +3226,6 @@ This chart: 228 armed · 194 filled · 48W/146L · -36.7R · 255 expired · 348 
 [2026-12-13 16:45 UTC] REJ SHORT D3 R:R 0.2 | rev | en 47676.8 sl 48790.63 pt 47405.13
 [2026-12-14 01:45 UTC] ZEXP SHORT target reached before a trigger
 [2026-12-24 16:00 UTC] TAG SHORT H4 OB 49219.75-50642.12 rev
+[2026-12-25 03:00 UTC] TURN SHORT SFP H1
+[2026-12-25 07:30 UTC] ARM SHORT A +SWEEP +OTE | rev H4 OB | turn SFP H1 | att 1 | en 49633.66 sl 50014.141 (sweep extreme (reversal), 1.93 ATR) pl 48844.04 pt 48201.01 rr 3.77 ft 40832.87 | tagged 2026-12-24 16:00
+[2026-12-25 07:45 UTC] CLOSE SHORT stopped on the fill candle -1.00R
