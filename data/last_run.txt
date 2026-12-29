@@ -1,3 +1,4 @@
-[07:00:26] archive through 2026-12-27; replaying nothing new
-[07:00:27] BTC regime (daily MA100): 13 trades since 2025-09-01, 12 closed (1.49R), open short from 2026-11-06 (3.58R)
-[07:00:29] done in 3 s · 2 downloads · 70487 signals (70186 resolved)
+[19:55:06] archive through 2026-12-28; replaying 2026-12-28
+[19:56:18] 2026-12-28: 100 coins, 175 new signals, 71 s
+[19:56:19] BTC regime (daily MA100): 13 trades since 2025-09-01, 12 closed (1.49R), open short from 2026-11-06 (3.614R)
+[19:56:20] done in 74 s · 2442 downloads · 70662 signals (70406 resolved)
