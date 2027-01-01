@@ -1,38 +1,38 @@
-[15:46:04] archive through 2026-12-30; signals from 2021-01-01; profiles P1, P2
-[15:46:04] 919 symbols in the archive (after filters)
-[15:46:17] daily candles loaded for 919 symbols (947 downloads so far)
-[15:46:18] 772 coins were in the daily top 100 at least once since 2021-01-01
-[15:46:24] 25/772 coins · 776 armed setups so far · 976 downloads
-[15:46:29] 50/772 coins · 1539 armed setups so far · 1003 downloads
-[15:46:33] 75/772 coins · 2124 armed setups so far · 1029 downloads
-[15:46:38] 100/772 coins · 2845 armed setups so far · 1055 downloads
-[15:46:43] 125/772 coins · 3264 armed setups so far · 1080 downloads
-[15:46:47] 150/772 coins · 3534 armed setups so far · 1106 downloads
-[15:46:51] 175/772 coins · 3866 armed setups so far · 1135 downloads
-[15:46:55] 200/772 coins · 4266 armed setups so far · 1161 downloads
-[15:46:59] 225/772 coins · 4623 armed setups so far · 1186 downloads
-[15:47:05] 250/772 coins · 5290 armed setups so far · 1213 downloads
-[15:47:09] 275/772 coins · 5908 armed setups so far · 1239 downloads
-[15:47:14] 300/772 coins · 6345 armed setups so far · 1266 downloads
-[15:47:18] 325/772 coins · 6691 armed setups so far · 1291 downloads
-[15:47:23] 350/772 coins · 7176 armed setups so far · 1317 downloads
-[15:47:28] 375/772 coins · 7648 armed setups so far · 1342 downloads
-[15:47:33] 400/772 coins · 8334 armed setups so far · 1368 downloads
-[15:47:39] 425/772 coins · 9020 armed setups so far · 1396 downloads
-[15:47:43] 450/772 coins · 9311 armed setups so far · 1421 downloads
-[15:47:47] 475/772 coins · 9767 armed setups so far · 1446 downloads
-[15:47:52] 500/772 coins · 10216 armed setups so far · 1471 downloads
-[15:47:57] 525/772 coins · 10704 armed setups so far · 1496 downloads
-[15:48:00] 550/772 coins · 10916 armed setups so far · 1521 downloads
-[15:48:05] 575/772 coins · 11255 armed setups so far · 1546 downloads
-[15:48:11] 600/772 coins · 11867 armed setups so far · 1572 downloads
-[15:48:15] 625/772 coins · 12373 armed setups so far · 1597 downloads
-[15:48:20] 650/772 coins · 12845 armed setups so far · 1623 downloads
-[15:48:25] 675/772 coins · 13310 armed setups so far · 1650 downloads
-[15:48:29] 700/772 coins · 13888 armed setups so far · 1675 downloads
-[15:48:34] 725/772 coins · 14385 armed setups so far · 1700 downloads
-[15:48:39] 750/772 coins · 15177 armed setups so far · 1725 downloads
-[15:48:44] 772/772 coins · 15698 armed setups so far · 1745 downloads
-[15:48:44] P1: 2945 armed · 2540 filled · 2536 closed · win 0.2871 · avg -0.079R net (-0.0375R gross) · PF 0.8935 · ΣR -200.4705 · max DD 337.5598R
-[15:48:44] P2: 12753 armed · 10957 filled · 10954 closed · win 0.2857 · avg -0.1252R net (-0.0385R gross) · PF 0.8388 · ΣR -1371.8944 · max DD 1504.2812R
-[15:48:44] done in 160 s · 1745 downloads
+[16:05:21] archive through 2026-12-31; signals from 2021-01-01; profiles P1, P2
+[16:05:23] 919 symbols in the archive (after filters)
+[16:05:35] daily candles loaded for 919 symbols (949 downloads so far)
+[16:05:36] 772 coins were in the daily top 100 at least once since 2021-01-01
+[16:05:43] 25/772 coins · 776 armed setups so far · 978 downloads
+[16:05:48] 50/772 coins · 1402 armed setups so far · 1005 downloads
+[16:05:53] 75/772 coins · 2124 armed setups so far · 1031 downloads
+[16:05:58] 100/772 coins · 2796 armed setups so far · 1056 downloads
+[16:06:04] 125/772 coins · 3241 armed setups so far · 1083 downloads
+[16:06:08] 150/772 coins · 3535 armed setups so far · 1108 downloads
+[16:06:13] 175/772 coins · 3867 armed setups so far · 1137 downloads
+[16:06:17] 200/772 coins · 4267 armed setups so far · 1163 downloads
+[16:06:22] 225/772 coins · 4624 armed setups so far · 1188 downloads
+[16:06:28] 250/772 coins · 5291 armed setups so far · 1215 downloads
+[16:06:33] 275/772 coins · 5910 armed setups so far · 1241 downloads
+[16:06:38] 300/772 coins · 6347 armed setups so far · 1267 downloads
+[16:06:42] 325/772 coins · 6694 armed setups so far · 1293 downloads
+[16:06:47] 350/772 coins · 7154 armed setups so far · 1319 downloads
+[16:06:53] 375/772 coins · 7661 armed setups so far · 1344 downloads
+[16:06:58] 400/772 coins · 8241 armed setups so far · 1370 downloads
+[16:07:04] 425/772 coins · 9021 armed setups so far · 1396 downloads
+[16:07:08] 450/772 coins · 9317 armed setups so far · 1423 downloads
+[16:07:13] 475/772 coins · 9773 armed setups so far · 1448 downloads
+[16:07:18] 500/772 coins · 10222 armed setups so far · 1473 downloads
+[16:07:22] 525/772 coins · 10710 armed setups so far · 1498 downloads
+[16:07:26] 550/772 coins · 10922 armed setups so far · 1523 downloads
+[16:07:31] 575/772 coins · 11261 armed setups so far · 1548 downloads
+[16:07:37] 600/772 coins · 11878 armed setups so far · 1574 downloads
+[16:07:41] 625/772 coins · 12379 armed setups so far · 1599 downloads
+[16:07:46] 650/772 coins · 12775 armed setups so far · 1625 downloads
+[16:07:51] 675/772 coins · 13316 armed setups so far · 1652 downloads
+[16:07:56] 700/772 coins · 13867 armed setups so far · 1677 downloads
+[16:08:00] 725/772 coins · 14342 armed setups so far · 1702 downloads
+[16:08:06] 750/772 coins · 15184 armed setups so far · 1727 downloads
+[16:08:11] 772/772 coins · 15705 armed setups so far · 1747 downloads
+[16:08:11] P1: 2948 armed · 2542 filled · 2539 closed · win 0.2879 · avg -0.0766R net (-0.0351R gross) · PF 0.8967 · ΣR -194.5203 · max DD 337.5598R
+[16:08:11] P2: 12757 armed · 10960 filled · 10960 closed · win 0.2859 · avg -0.124R net (-0.0373R gross) · PF 0.8403 · ΣR -1359.5377 · max DD 1504.2812R
+[16:08:11] done in 170 s · 1747 downloads
