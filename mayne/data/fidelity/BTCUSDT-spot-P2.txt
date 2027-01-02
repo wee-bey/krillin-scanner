@@ -1,5 +1,5 @@
-mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2026-12-31 23:45 UTC · full daily history for W/D
-This chart: 230 armed · 196 filled · 48W/148L · -38.7R · 255 expired · 349 invalidated
+mayne.v1 JS engine mayne.v1.1-js.1 · BINANCE:BTCUSDT · P2 H4–M15 · trigger M15 · data 2017-08-17 04:00 → 2027-01-01 23:45 UTC · full daily history for W/D
+This chart: 230 armed · 196 filled · 48W/148L · -38.7R · 256 expired · 349 invalidated
 [2017-10-18 13:45 UTC] TAG LONG H4 FVG 5010.2-5173.1 rev
 [2017-10-18 16:00 UTC] TURN LONG SFP H1
 [2017-10-18 18:30 UTC] REJ LONG D3 R:R 0.7 | rev | en 5400.01 sl 5026.4694 pt 5649.99
@@ -3236,3 +3236,10 @@ This chart: 230 armed · 196 filled · 48W/148L · -38.7R · 255 expired · 349 
 [2026-12-31 00:00 UTC] TAG SHORT H4 OB 49836.16-50419.29 rev
 [2026-12-31 00:15 UTC] ZINV SHORT zone breached
 [2026-12-31 20:00 UTC] TAG SHORT H4 OB+FVG 48226.85-51691.63 rev
+[2027-01-01 00:00 UTC] TURN SHORT SFP H1
+[2027-01-01 04:45 UTC] REJ SHORT D3 R:R 0.5 | rev | en 49176.22 sl 49758.934 pt 48874.01
+[2027-01-01 14:15 UTC] REJ SHORT D3 R:R 1.0 | rev | en 49422.96 sl 49757.235 pt 49080.65
+[2027-01-01 19:00 UTC] REJ SHORT D3 R:R 1.1 | rev | en 49028.19 sl 49764.014 pt 48198.09
+[2027-01-01 20:30 UTC] REJ SHORT D3 R:R 0.5 | rev | en 48975.9 sl 49760.486 pt 48611
+[2027-01-01 21:00 UTC] REJ SHORT D3 R:R 0.7 | rev | en 48862.52 sl 49770.159 pt 48198.09
+[2027-01-01 21:15 UTC] ZEXP SHORT target reached before a trigger
